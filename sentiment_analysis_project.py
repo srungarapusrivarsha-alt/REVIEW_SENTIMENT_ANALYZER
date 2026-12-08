@@ -27,6 +27,9 @@ h1, h2, h3, p, label {
     border-radius: 10px;
     width: 100%;
 }
+.stAlert p {
+    color: white !important;
+}
 
 </style>
 """, unsafe_allow_html=True)
